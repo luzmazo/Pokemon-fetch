@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buscador Pokémon con Fetch</title>
+    <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet" href="style-responsive.css" />
+  </head>
+  <body>
+
+    <section class="busqueda-pokemon">
+      <div class="container">
+        <div class = "columnas">
+          <div class="columna-buscador">
+         <h1>Buscar Pokémon</h1>
+      <input
+        type="text"
+        id="characterName" placeholder="Ingresa el nombre o el tipo del Pokémon"/>
+      <button id="searchBtn">Buscar</button>
+
+       <article
+        id="characterCard"
+        class="character-card"
+        style="display: none"           
+      ></article>
+      
+
+         <h1>Obtener información por tipo de Pokémon</h1>
+            <div>
+              <input id="pokemonType" type="text" placeholder="Ej: water, fire, grass, ice, normal, flying," />
+              <button id="searchTypeBtn">Buscar tipo</button>
+            </div>
+
+              <div class="type" id="typeInfo"></div>
+                  
+            </div>
+         </div>
+         
+      <div class="columna-lista">
+    
+        <h1>Lista de los primeros 50 Pokémon</h1>
+
+        <div id="pokemonList" class="pokemon-list"></div>
+      </div>
+        </div>
+      
+    </section>
+
+     <script src="script.js"></script>
+  </body>
+</html>
